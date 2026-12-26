@@ -9,7 +9,7 @@
   var f=document.getElementById('pedidoForm');
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    var linhas=['Olá, vim pelo site da Sinfel e quero um orçamento.','Linha: '+f.dataset.assunto];
+    var linhas=['Olá, vim pelo site da Sinfel e quero um orçamento.','Assunto: '+f.dataset.assunto];
     new FormData(f).forEach(function(v,k){ if(v.trim()) linhas.push(k+': '+v.trim()); });
     window.open('https://wa.me/5534998271583?text='+encodeURIComponent(linhas.join('\n')),'_blank','noopener');
   });
