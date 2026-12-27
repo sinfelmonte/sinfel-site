@@ -126,6 +126,10 @@ footer hr{border:0;border-top:1px solid rgba(255,255,255,.2);width:100%;margin:0
 .theme{background:none;border:1px solid var(--line);border-radius:4px;color:var(--fg);min-height:40px;min-width:40px;cursor:pointer;font-size:18px}
 
 /* páginas de produto */
+header.main nav ul{flex-wrap:wrap;justify-content:center}
+header.main nav a{padding:10px 7px;font-size:14.5px}
+header.main nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--laranja-500)}
+header.main .btn{white-space:nowrap}
 .migalhas{font-size:14px;color:#DCE6EF;margin-bottom:20px}
 .migalhas a{color:#fff}
 .topo{background:#082954;color:#DCE6EF;padding-block:40px 56px}
