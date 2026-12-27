@@ -80,7 +80,7 @@
   </div>
 </div>
 
-<section id="linha">
+<section id="linha" class="alt">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">O que temos</p>
@@ -96,62 +96,68 @@
   </div>
 </section>
 
-<section id="medidas" class="alt">
+<section id="medidas">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Como identificar</p>
-      <h2>Como pedir o parafuso certo</h2>
-      <p>Traga o parafuso velho à loja ou passe estas informações.</p>
+      <h2>Milímetro ou polegada?</h2>
+      <p>Comece pela cabeça do parafuso: número é milímetro, risco é polegada. Se não tiver marca, meça a rosca. Depois siga os mesmos cinco passos nos dois. Toque nos botões ou arraste para o lado para comparar.</p>
     </div>
-    <div class="duas">
-      <div>
-        <ol class="passos" style="margin-top:16px">
-          <li><strong>Diâmetro</strong> da rosca, em milímetros (M10) ou polegadas (3/8").</li>
-          <li><strong>Passo</strong>, que é a distância entre um filete e outro.</li>
-          <li><strong>Comprimento</strong>. No sextavado, conta só o corpo, sem a cabeça.</li>
-          <li><strong>Resistência</strong> gravada na cabeça. Nos de milímetro, é um número, como 8.8 ou 10.9. Nos de polegada, são riscos. <a href="#polegada">Veja como ler</a>.</li>
-        </ol>
+    <div class="deslizar" data-deslizar>
+      <div class="abas" role="group" aria-label="Escolha o tipo de parafuso">
+        <button type="button" data-ir="milimetro" aria-pressed="true">Milímetro</button>
+        <button type="button" data-ir="polegada" aria-pressed="false">Polegada</button>
       </div>
-      <div><table class="tabela"><caption>Parafuso sextavado em milímetros, rosca grossa</caption><thead><tr><th scope="col">Rosca</th><th scope="col">Passo</th><th scope="col">Chave</th></tr></thead><tbody>
+      <div class="trilho" tabindex="0" role="region" aria-label="Parafuso em milímetro e em polegada, arraste para o lado">
+      <article class="painel" id="milimetro" aria-labelledby="milimetro-t">
+        <div class="painel-topo"><svg class="cabeca" viewBox="0 0 100 100" role="img" aria-label="Cabeça de parafuso em milímetro, com o número 8.8 gravado"><path d="M50 6L88 28V72L50 94L12 72V28Z"/><circle cx="50" cy="50" r="33"/><text x="50" y="59" text-anchor="middle">8.8</text></svg><div><h3 id="milimetro-t">Parafuso em milímetro</h3><p>Tem um <strong>número</strong> na cabeça, como 8.8. A medida começa com M.</p></div></div>
+        <div class="duas">
+        <ol class="passos">
+          <li><strong>Diâmetro.</strong> Meça por fora da rosca. Dá um pouco menos que o nome: um M10 mede perto de 9,8 mm.</li>
+          <li><strong>Rosca.</strong> Meça o passo, que é a distância entre um filete e outro, em milímetros. O mais comum é a rosca grossa, da tabela.</li>
+          <li><strong>Comprimento.</strong> Em milímetros. No sextavado, conta só o corpo, sem a cabeça.</li>
+          <li><strong>Resistência.</strong> É o número na cabeça: 8.8 é o de uso geral em máquina, 10.9 é mais forte e 12.9 é mais forte ainda.</li>
+          <li><strong>Como pedir.</strong> M10 x 1,5 x 40, classe 8.8.</li>
+        </ol>
+        <div><table class="tabela"><caption>Parafuso sextavado em milímetros, rosca grossa</caption><thead><tr><th scope="col">Rosca</th><th scope="col">Passo</th><th scope="col">Chave</th></tr></thead><tbody>
 <tr><td>M6</td><td>1,00 mm</td><td>10 mm</td></tr>
 <tr><td>M8</td><td>1,25 mm</td><td>13 mm</td></tr>
 <tr><td>M10</td><td>1,50 mm</td><td>17 mm</td></tr>
 <tr><td>M12</td><td>1,75 mm</td><td>19 mm</td></tr>
+<tr><td>M14</td><td>2,00 mm</td><td>22 mm</td></tr>
 <tr><td>M16</td><td>2,00 mm</td><td>24 mm</td></tr>
+<tr><td>M18</td><td>2,50 mm</td><td>27 mm</td></tr>
 <tr><td>M20</td><td>2,50 mm</td><td>30 mm</td></tr>
-</tbody></table><p class="nota">A chave pode mudar conforme a norma do parafuso. M10 também aparece com chave 16, e M12 com chave 18.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="polegada">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Parafuso em polegada</p>
-      <h2>Como identificar o parafuso em polegada</h2>
-      <p>Ainda aparece muito em trator, implemento e máquina mais antiga. A rosca é contada em fios por polegada, e não pelo passo.</p>
-    </div>
-    <div class="duas">
-      <div>
+<tr><td>M24</td><td>3,00 mm</td><td>36 mm</td></tr>
+</tbody></table><p class="nota">A chave pode mudar conforme a norma. M10 também aparece com chave 16, e M12 com chave 18.</p></div>
+        </div>
+        <button class="btn btn-ghost" type="button" data-ir="polegada">Ver em polegada →</button>
+      </article>
+      <article class="painel" id="polegada" aria-labelledby="polegada-t">
+        <div class="painel-topo"><svg class="cabeca" viewBox="0 0 100 100" role="img" aria-label="Cabeça de parafuso em polegada, com três riscos"><path d="M50 6L88 28V72L50 94L12 72V28Z"/><circle cx="50" cy="50" r="33"/><path d="M50 40V24M58.700 55L72.500 63M41.300 55L27.500 63"/></svg><div><h3 id="polegada-t">Parafuso em polegada</h3><p>Tem <strong>riscos</strong> na cabeça, e não número. A medida vem em fração, como 3/8".</p></div></div>
+        <div class="duas">
         <ol class="passos">
-          <li><strong>Meça o diâmetro por fora da rosca.</strong> Ele dá um pouco menos que o nome. Um parafuso de 1/2" mede perto de 12,5 mm.</li>
-          <li><strong>Conte os fios.</strong> Encoste uma régua na rosca e conte quantos filetes cabem em 1 polegada, que são 25,4 mm. Se o parafuso é curto, conte em meia polegada e dobre.</li>
-          <li><strong>Veja se a rosca é grossa ou fina.</strong> A grossa se chama UNC, e a fina, UNF. No mesmo diâmetro, uma não entra na outra.</li>
-          <li><strong>Olhe os riscos na cabeça.</strong> Sem risco costuma ser grau 2, o mais comum. Com 3 riscos é grau 5. Com 6 riscos é grau 8, o mais resistente.</li>
-          <li><strong>Peça nesta ordem:</strong> diâmetro, fios, comprimento e grau. Exemplo: 1/2" x 13 fios x 2", grau 5.</li>
+          <li><strong>Diâmetro.</strong> Meça por fora da rosca. Dá um pouco menos que o nome: um de 1/2" mede perto de 12,5 mm.</li>
+          <li><strong>Rosca.</strong> Conte quantos fios cabem em 1 polegada, que são 25,4 mm. A grossa se chama UNC, e a fina, UNF. Uma não entra na outra.</li>
+          <li><strong>Comprimento.</strong> Em polegadas. No sextavado, também conta só o corpo, sem a cabeça.</li>
+          <li><strong>Resistência.</strong> São os riscos na cabeça: 3 riscos é grau 5, e 6 riscos é grau 8, mais forte. Sem risco costuma ser grau 2.</li>
+          <li><strong>Como pedir.</strong> 3/8" x 16 fios x 1 1/2", grau 5.</li>
         </ol>
-      </div>
-      <div><table class="tabela"><caption>Parafuso sextavado em polegada</caption><thead><tr><th scope="col">Diâmetro</th><th scope="col">UNC (grossa)</th><th scope="col">UNF (fina)</th><th scope="col">Chave</th></tr></thead><tbody>
-<tr><td>1/4"</td><td>20 fios</td><td>28 fios</td><td>7/16"</td></tr>
-<tr><td>5/16"</td><td>18 fios</td><td>24 fios</td><td>1/2"</td></tr>
-<tr><td>3/8"</td><td>16 fios</td><td>24 fios</td><td>9/16"</td></tr>
-<tr><td>7/16"</td><td>14 fios</td><td>20 fios</td><td>5/8"</td></tr>
-<tr><td>1/2"</td><td>13 fios</td><td>20 fios</td><td>3/4"</td></tr>
-<tr><td>5/8"</td><td>11 fios</td><td>18 fios</td><td>15/16"</td></tr>
-<tr><td>3/4"</td><td>10 fios</td><td>16 fios</td><td>1&nbsp;1/8"</td></tr>
-<tr><td>7/8"</td><td>9 fios</td><td>14 fios</td><td>1&nbsp;5/16"</td></tr>
-<tr><td>1"</td><td>8 fios</td><td>12 fios</td><td>1&nbsp;1/2"</td></tr>
+        <div><table class="tabela"><caption>Parafuso sextavado em polegada, com os fios por polegada</caption><thead><tr><th scope="col">Diâmetro</th><th scope="col">UNC (grossa)</th><th scope="col">UNF (fina)</th><th scope="col">Chave</th></tr></thead><tbody>
+<tr><td>1/4"</td><td>20</td><td>28</td><td>7/16"</td></tr>
+<tr><td>5/16"</td><td>18</td><td>24</td><td>1/2"</td></tr>
+<tr><td>3/8"</td><td>16</td><td>24</td><td>9/16"</td></tr>
+<tr><td>7/16"</td><td>14</td><td>20</td><td>5/8"</td></tr>
+<tr><td>1/2"</td><td>13</td><td>20</td><td>3/4"</td></tr>
+<tr><td>5/8"</td><td>11</td><td>18</td><td>15/16"</td></tr>
+<tr><td>3/4"</td><td>10</td><td>16</td><td>1&nbsp;1/8"</td></tr>
+<tr><td>7/8"</td><td>9</td><td>14</td><td>1&nbsp;5/16"</td></tr>
+<tr><td>1"</td><td>8</td><td>12</td><td>1&nbsp;1/2"</td></tr>
 </tbody></table><p class="nota">A chave pode mudar em parafusos especiais, como os de alta resistência para estrutura.</p></div>
+        </div>
+        <button class="btn btn-ghost" type="button" data-ir="milimetro">← Ver em milímetro</button>
+      </article>
+      </div>
     </div>
     <div class="aviso"><h3>Parece igual, mas não é</h3><p>M8 e 5/16", M10 e 3/8", M12 e 1/2" são parecidos no olho e têm rosca diferente. Se a porca entra e trava depois de duas ou três voltas, não force: confira se um é em milímetro e o outro em polegada.</p></div>
   </div>
