@@ -54,8 +54,8 @@ section{padding-block:64px}
 header.main{background:var(--bg);border-bottom:4px solid var(--laranja-500);z-index:5}
 header.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img.logo{height:92px;width:92px;display:block;background:#fff;border-radius:8px;padding:4px}
-@media(max-width:560px){.brand img.logo{height:64px;width:64px}}
+.brand img.logo{height:62px;width:auto;display:block;background:#fff;border-radius:8px;padding:4px}
+@media(max-width:560px){.brand img.logo{height:50px}}
 .wordmark{display:grid;line-height:1}
 .wordmark strong{font-family:var(--font-titulo);font-weight:800;font-size:28px;color:var(--head);letter-spacing:.02em}
 .wordmark small{font-family:var(--font-titulo);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-soft);margin-top:4px}
@@ -178,3 +178,8 @@ footer .paginas a{padding-block:6px}
 .cabeca{flex:0 0 84px;width:84px;height:84px;fill:none;stroke:var(--link);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .cabeca text{fill:var(--link);stroke:none;font:800 25px var(--font-titulo)}
 @media(max-width:560px){.painel{flex-basis:92%;padding:20px 16px}.painel .tabela th,.painel .tabela td{padding:10px 8px}.cabeca{flex-basis:68px;width:68px;height:68px}}
+
+/* cabeçalho com o logo horizontal */
+header.main .wrap,.contact-bar .wrap{max-width:1200px}
+header.main nav a{padding:10px 8px;font-size:14px}
+@media(min-width:861px) and (max-width:1279px){header.main .wrap{flex-wrap:wrap}header.main nav{order:3;flex-basis:100%}header.main nav ul{flex-wrap:wrap;justify-content:center}}
