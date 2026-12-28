@@ -164,6 +164,7 @@ nav a:hover{background:var(--bg-alt)}
 /* diferenciais */
 .dif{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .dif .card{border-top:4px solid var(--laranja-500)}
+@media(min-width:1000px){.dif{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.dif .card{padding:20px 16px}}
 .dif .n{font-family:var(--font-titulo);font-weight:800;font-size:40px;color:var(--laranja-500);line-height:1}
 
 /* brands: faixa em movimento; sem JavaScript ou com "reduzir movimento" vira grade parada */
@@ -313,7 +314,7 @@ footer hr{border:0;border-top:1px solid rgba(255,255,255,.2);width:100%;margin:0
     </div>
     <div class="dif">
       <article class="card"><span class="n">25+</span><h3>Anos de tradição</h3><p>Fundada em 2000, a Sinfel é referência em peças e insumos agrícolas na região.</p></article>
-      <article class="card"><span class="n">&#9888;</span><h3>Plantão de emergência</h3><p>Quando a máquina não pode esperar, o plantão (34) 99651-3168 está à disposição.</p></article>
+      <article class="card"><span class="n">&#9888;</span><h3>Plantão de emergência</h3><p>Quando a máquina não pode esperar, o plantão <span style="white-space:nowrap">(34) 99651-3168</span> está à disposição.</p></article>
       <article class="card"><span class="n">&#9654;</span><h3>Entrega em Monte Carmelo</h3><p>A peça chega até você, na lavoura ou na oficina, sem perder o dia.</p></article>
       <article class="card"><span class="n">&#9733;</span><h3>Marcas de confiança</h3><p>Trabalhamos com marcas reconhecidas, com qualidade e procedência.</p></article>
       <article class="card"><span class="n">&#9825;</span><h3>Atendimento próximo</h3><p>Conversa franca, orientação na escolha da peça e orçamento sem complicação.</p></article>
