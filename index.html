@@ -174,9 +174,15 @@ nav a:hover{background:var(--bg-alt)}
 .dif .card{border-top:4px solid var(--laranja-500)}
 .dif .n{font-family:var(--font-titulo);font-weight:800;font-size:40px;color:var(--laranja-500);line-height:1}
 
-/* brands */
+/* brands: faixa em movimento; sem JavaScript ou com "reduzir movimento" vira grade parada */
 .brands{display:flex;flex-wrap:wrap;gap:12px}
-.brands span{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 22px;font-family:var(--font-titulo);font-weight:700;font-size:20px;letter-spacing:.04em;color:var(--head)}
+.brands span{flex:none;display:flex;align-items:center;justify-content:center;width:180px;height:88px;padding:12px 18px;background:#fff;border:1px solid var(--line);border-radius:8px;font-family:var(--font-titulo);font-weight:700;font-size:20px;letter-spacing:.04em;color:#082954}
+.brands img{max-width:100%;max-height:100%;object-fit:contain}
+.brands.correndo{display:block;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.brands .trilho{display:flex;width:max-content;animation:correr 60s linear infinite}
+.brands .trilho span{margin-right:12px}
+.brands:hover .trilho{animation-play-state:paused}
+@keyframes correr{to{transform:translateX(-50%)}}
 
 /* sobre */
 .about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
@@ -459,5 +465,15 @@ footer hr{border:0;border-top:1px solid rgba(255,255,255,.2);width:100%;margin:0
 })();
 </script>
 
+<script>
+(function(){
+  var lista=document.getElementById('brandList');
+  if(!lista||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var trilho=document.createElement('div');trilho.className='trilho';
+  Array.prototype.slice.call(lista.children).forEach(function(c){trilho.appendChild(c)});
+  Array.prototype.slice.call(trilho.children).forEach(function(c){var d=c.cloneNode(true);d.setAttribute('aria-hidden','true');trilho.appendChild(d)});
+  lista.appendChild(trilho);lista.classList.add('correndo');
+})();
+</script>
 </body>
 </html>
